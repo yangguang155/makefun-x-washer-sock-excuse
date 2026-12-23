@@ -16,6 +16,8 @@ ENTRY = (
 
 
 def main() -> None:
+    # Guard the gate locally: the line must stay within 160 chars.
+    assert 1 <= len(ENTRY) <= 160, len(ENTRY)
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8", newline="") as fh:
         fh.write(ENTRY)

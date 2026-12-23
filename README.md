@@ -1,5 +1,9 @@
 # makefun-x-washer-sock-excuse
 
+[![make.fun · u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
+[![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/yangguang155/makefun-x-washer-sock-excuse/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
+[![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/yangguang155/makefun-x-washer-sock-excuse/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
+
 Entry for the make.fun contest "The Funniest One-Line Excuse Your
 Washing Machine Gave for Eating One Sock" ($2, 5 places).
 
@@ -32,3 +36,4 @@ cat /output/entry.txt
 
 The excuse is written in the machine's first-person voice, one
 line, no title, no surrounding quotation marks, per the brief.
+Contest page: https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf
